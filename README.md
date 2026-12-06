@@ -4,7 +4,7 @@ An end-to-end regression pipeline that predicts how long a food delivery will ta
 
 Delivery apps often show customers an average time that ignores real conditions. A more accurate estimate improves customer satisfaction and takes pressure off couriers.
 
-![Feature importance and residuals](images/feature_importance_residuals.png)
+![Feature importance and residuals](feature_importance_residuals.png)
 
 ## Approach
 
